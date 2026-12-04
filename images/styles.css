@@ -1,0 +1,44 @@
+.submit-btn:hover{
+  transform: translateY(-5px);
+}
+
+.submit-btn{
+  transition: tranform 0.3s linear !important;
+}
+
+.card{
+  transition: transform 1.0s linear;
+}
+
+.card:hover{
+  transform: scale(1.05);
+  box-shadow: 2px 2px 5px black;
+
+}
+.banner-container{
+  width: 90%;
+  height: 500px;
+}
+.image-container{
+  height: 300px;
+}
+.banner{
+  height: 500px;
+}
+.why-card{
+  transition: transform 0.5s ease-in-out;
+  width: 30%;
+}
+
+.why-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 2px 2px 5px rgb(147, 144, 144);
+
+}
+
+button{
+  transition: transform 1.5s linear;
+}
+button:hover{
+  transform: translateY(-4px);
+}

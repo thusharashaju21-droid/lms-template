@@ -1,0 +1,28 @@
+
+.submit-btn{
+    transition: transform 0.5s ease-in-out !important;
+}
+
+.submit-btn:hover{
+    transform: translateY(-5px);
+    background-color: rgb(3, 3, 73);
+}
+
+.banner-content{
+    margin-left: 40px;
+}
+
+.card{
+    transition: transform 0.5s linear;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 2px 2px 5px black;
+}
+
+.carousel-item>img{
+    height: 400px;
+}
+
+

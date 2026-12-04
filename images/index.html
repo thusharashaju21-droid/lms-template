@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--NAVIGATION BAR STATING-->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom" style="height:75px;">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">Learn <span class="text-primary">Hub</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">My Course</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Login</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <button class="submit-btn btn btn-primary  text-white" type="submit">SignUp</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!--NAVIGATION BAR ENDING -->
+
+    <!--BANNER STATING-->
+    <div class=" bg-body-tertiary p-5">
+        <div style="margin-left: 90px;">
+            <h1 class="fw-bold">All Courses</h1>
+            <p class="text-muted">Pick a course and start learning today.</p>
+        </div>
+    </div>
+    <!--BANNER ENDING-->
+
+    <!--FILLTER STATING-->
+    <div class="d-flex justify-content-between container my-5">
+
+        <div class="w-25 border">
+            <input type="search" placeholder="Search" class="form-control">
+        </div>
+
+        <div class="w-25 border">
+            <select name="" id="" class="form-control form-select">
+                <option value="">All Levels</option>
+                <option value="">Beginner</option>
+                <option value="">Intermediate</option>
+                <option value="">Advanced</option>
+            </select>
+        </div>
+
+        <div class="w-25 border">
+            <select name="" id="" class="form-control form-select">
+
+                <option value="">All Categories</option>
+                <option value="">Web Development</option>
+                <option value="">Data Analytics</option>
+                <option value="">Mearn Stack</option>
+            </select>
+        </div>
+    </div>
+    <!--FILLTER ENDING-->
+
+    <!--COURSE CARD STARTING -->
+
+    <!--ROW-1-->
+    <div>
+        <div class="container">
+            <div class="row d-flex">
+                <div class="col-lg-4 col-md-6 col-12 d-flex justify-content-center">
+                    <div class="card" style="height: 450px; width: 20rem;">
+                        <div class="card-color1">
+                            <img src="./jackson-sophat-wUbNvDTsOIc-unsplash.jpg" class="card-img-top" alt="">
+                            
+                        </div>
+
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-primary-subtle ps-2 my-3">Beginner</div>
+                            <h5 class="card-title fw-bold">HTML & CSS Fundamentals</h5>
+                            <p class="card-text text-muted">Build beautiful, responsive websites from scratch.</p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    12 hours</span>
+                                <span class="fw-bold">₹999</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 d-flex justify-content-center">
+                    <div class="card" style="height: px; width: 20rem;">
+                        <div class="card-color2">
+                             <img src="./rubaitul-azad-ZIPFteu-R8k-unsplash (1).jpg" class="card-img-top" alt="">
+                        </div>
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-primary-subtle ps-2 my-3">Beginner</div>
+                            <h5 class="card-title fw-bold">Python for Beginners</h5>
+                            <p class="card-text text-muted">Learn programming logic with the easiest language.</p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    20 hours</span>
+                                <span class="fw-bold">₹1,499</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 d-flex justify-content-center">
+                    <div class="card" style="height: 450px; width: 20rem;">
+
+                        <div class="card-color3">
+                            <img src="./istockphoto-513320180-1024x1024.jpg" class="card-img-top" alt="">
+                        </div>
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-warning-subtle ps-2 my-3">Intermediate</div>
+                            <h5 class="card-title fw-bold">React Masterclass</h5>
+                            <p class="card-text text-muted">Create fast, modern user interfaces framework with React.
+                            </p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    25 hours</span>
+                                <span class="fw-bold">₹2,499</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 my-3 d-flex justify-content-center">
+                    <div class="card" style="height: 450px; width: 20rem;">
+                        <div class="card-color4">
+                             <img src="./woliul-hasan-4-yeG2gNY0M-unsplash.jpg" class="card-img-top" alt="">
+                        </div>
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-primary-subtle ps-2 my-3">Beginner</div>
+                            <h5 class="card-title fw-bold">Bootstrap 5 Crash Course</h5>
+                            <p class="card-text text-muted">Design responsive pages faster using ready-made components.
+                            </p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    8 hours</span>
+                                <span class="fw-bold">₹799</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 my-3 d-flex justify-content-center">
+                    <div class="card" style="height: 450px; width: 20rem;">
+                        <div class="card-color5">
+                            <img src="./images.jpeg" class="card-img-top" alt="">
+                        </div>
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-warning-subtle ps-2 my-3">Intermediate</div>
+                            <h5 class="card-title fw-bold">Django Web Development</h5>
+                            <p class="card-text text-muted">Build full-stack web apps and REST APIs with Django.</p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    30 hours</span>
+                                <span class="fw-bold">₹2,999</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 my-3 d-flex justify-content-center">
+                    <div class="card" style="height: 450px; width: 20rem;">
+                        <div class="card-color6">
+                            <img src="./tailwind-logo-wind_0.png.webp" class="card-img-top" alt="">
+                        </div>
+                        <div class="card-body">
+                            <div class=" rounded-pill bg-warning-subtle ps-2 my-3">Intermediate</div>
+                            <h5 class="card-title fw-bold">Tailwind CSS Essentials</h5>
+                            <p class="card-text text-muted">Style modern interfaces using utility-first CSS and Lot Of
+                                classes</p>
+                            <div class="d-flex justify-content-between my-3">
+                                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-clock" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                                    </svg>
+                                    10 hours</span>
+                                <span class="fw-bold">₹₹1,199</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">View Course</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--FOOTER STATING-->
+    <div class="bg-black p-5 mt-5">
+
+        <div class="container row text-white p-3 mx-auto">
+
+            <div class="col-6 ">
+                <h3>LearnHub</h3>
+                <p>Affordable, practical courses for everyone who wants to learn to code.</p>
+            </div>
+            <div class="col-2 d-flex flex-column justify-content-evenly">
+                <h5>Explore</h5>
+                <a class="nav-link" href="#">All Courses</a>
+                <a class="nav-link" href="#">My Courses</a>
+            </div>
+            <div class="col-2 d-flex flex-column justify-content-evenly">
+                <h5>Account</h5>
+                <a class="nav-link" href="#">Login</a>
+                <a class="nav-link" href="#">Sign Up</a>
+            </div>
+            <div class="col-2 d-flex flex-column justify-content-evenly">
+                <h5>Contact</h5>
+                <a class="nav-link" href="#">hello@learnhub.com</a>
+                <a class="nav-link" href="#">+91 97644322556</a>
+            </div><br>
+            <hr class="my-3" style="color:white;">
+
+            <p class="text-center my-3">© 2026 LearnHub. All rights reserved.</p>
+
+        </div>
+
+
+    </div>
+    <!--FOOTER ENDING-->
+
+
+</body>
+
+</html>
